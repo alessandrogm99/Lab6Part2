@@ -1,0 +1,15 @@
+Press 1 to use whole dollars or 2 to use currency: 2
+Enter account name: MySavings
+Enter starting balance (currency, e.g., 250.75): 200.50
+
+Account Name: MySavings, Balance: $200.50
+Enter D to deposit, W to withdraw, or Q to quit: D
+Amount to DEPOSIT (currency): 25.75
+Account Name: MySavings, Balance: $226.25
+Enter D to deposit, W to withdraw, or Q to quit: W
+Amount to WITHDRAW (currency): 10.10
+Account Name: MySavings, Balance: $216.15
+Enter D to deposit, W to withdraw, or Q to quit: Q
+
+Final (currency) account state:
+Account Name: MySavings, Balance: $216.15

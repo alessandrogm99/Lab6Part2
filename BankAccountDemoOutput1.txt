@@ -1,0 +1,17 @@
+Press 1 to use whole dollars or 2 to use currency: 1
+Using whole dollar mode...
+Press 1 to use whole dollars or 2 to use currency: 1
+Enter account name: MyAccount
+Enter starting balance (whole dollars): 100
+
+Account Name: MyAccount, Balance: $100.00
+Enter D to deposit, W to withdraw, or Q to quit: D
+Amount to DEPOSIT (whole dollars): 50
+Account Name: MyAccount, Balance: $150.00
+Enter D to deposit, W to withdraw, or Q to quit: W
+Amount to WITHDRAW (whole dollars): 30
+Account Name: MyAccount, Balance: $120.00
+Enter D to deposit, W to withdraw, or Q to quit: Q
+
+Final (whole-dollar) account state:
+Account Name: MyAccount, Balance: $120.00
